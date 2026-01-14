@@ -1,0 +1,3 @@
+# Big Data E-Commerce Behavior Data from Multi Category Store - C++ Language
+
+This project is a **Multi-category Store Management System** implemented using data structures. It involves managing and analyzing product data for multiple brands, including tracking views, purchases, and cart additions. The program utilizes a Binary Search Tree (BST) for storing product data, a linked list to manage categories, and various sorting and merging techniques to display the most viewed, purchased, or carted brands. It provides an interactive menu for users to query product details, brand performance, and more, using data from a CSV file.
